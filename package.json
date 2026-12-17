@@ -44,7 +44,7 @@
     "strip-css-comments": "5.0.0",
     "transform-ast": "2.4.4",
     "typescript": "npm:@typescript/typescript6@6.0.2",
-    "vite": "8.3.5",
+    "vite": "8.4.4",
     "vite-plugin-checker": "0.14.5"
   },
   "vaadin": {
@@ -87,7 +87,7 @@
       "strip-css-comments": "5.0.0",
       "transform-ast": "2.4.4",
       "typescript": "npm:@typescript/typescript6@6.0.2",
-      "vite": "8.3.5",
+      "vite": "8.4.4",
       "vite-plugin-checker": "0.14.5"
     },
     "hash": "f3d1f4ee05f7d6ee06b22eb4536c6a468cf552dc4d4d1751e3ae3e8b74c12b01"
